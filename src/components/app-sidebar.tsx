@@ -149,7 +149,7 @@ const AppSidebar = () => {
             </div>
           </SidebarGroup>
         )}
-        {stats?.activeOutages ||
+        {stats?.activeOutages !== 0 ||
           (stats?.resolvedToday !== 0 && (
             <SidebarGroup>
               <div className="flex items-center gap-2 w-full mb-2">
