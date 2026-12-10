@@ -1,4 +1,14 @@
-import { BarChart3, Bell, Clock, Users, Zap, Map } from "lucide-react";
+import {
+  BarChart3,
+  Bell,
+  Clock,
+  Users,
+  Zap,
+  Map,
+  ZapOff,
+  ZapIcon,
+  Circle,
+} from "lucide-react";
 
 export const navLinks = [
   {
@@ -47,19 +57,22 @@ export const filters = [
     id: 1,
     title: "Active",
     value: OutageStatus.ACTIVE,
-    borderColor: "border-red-500",
+    backgroundColor: "bg-red-500/20",
+    icon: ZapOff,
   },
   {
     id: 2,
     title: "Investigating",
     value: OutageStatus.INVESTIGATING,
-    borderColor: "border-yellow-500",
+    backgroundColor: "bg-yellow-500/20",
+    icon: Circle,
   },
   {
     id: 3,
     title: "Resolved",
     value: OutageStatus.RESOLVED,
-    borderColor: "border-green-500",
+    backgroundColor: "bg-green-500/20",
+    icon: ZapIcon,
   },
 ];
 

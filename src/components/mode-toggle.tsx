@@ -18,7 +18,7 @@ export function ModeToggle() {
         <Button
           variant="outline"
           size="icon"
-          className="rounded-md w-full flex items-center justify-center gap-2"
+          className="rounded-2xl w-full flex items-center justify-center gap-2"
         >
           {theme === "light" && <Sun />}
           {theme === "dark" && <Moon />}

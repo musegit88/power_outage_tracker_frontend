@@ -27,7 +27,7 @@ const Navbar = () => {
       <div className="flex items-center justify-between">
         <div className="flex items-center gap-2">
           <SidebarTrigger />
-          <Separator orientation="vertical" className="mr-2" />
+          {!open && <Separator orientation="vertical" className="mr-2" />}
           {!open && (
             <div className="flex items-center">
               <Logo />
